@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - EDUMAX</title>
+    <meta name="description" content="Create a new EDUMAX account to start learning from expert instructors worldwide.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; color: white;">
+                <div style="background-color: var(--secondary-color); width: 40px; height: 40px; transform: skew(-15deg); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-book-open" style="color: #1a2238; transform: skew(15deg);"></i>
+                </div>
+                <div style="display: flex; flex-direction: column; line-height: 1;">
+                    <span style="color: #fff; font-weight: 800; font-size: 1.4rem; letter-spacing: 1px;">EDUMAX</span>
+                    <span style="color: #ccc; font-size: 0.7rem; font-weight: 400; text-transform: none;">Education Of Best</span>
+                </div>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="login.html" class="active" style="color: var(--secondary-color); font-weight: bold;"><i class="fas fa-user-circle" style="margin-right: 5px;"></i>LOGIN</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" style="color: white;">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header" style="padding: 6rem 0 3rem 0; min-height: 300px; display: flex; align-items: center;">
+        <div class="container">
+            <h1>Create an Account</h1>
+            <p>Join EDUMAX today and unlock access to premium education.</p>
+        </div>
+    </header>
+
+    <!-- Register Section -->
+    <section class="section" style="padding-top: 3rem; background-color: #f8fafc;">
+        <div class="container">
+            <div class="contact-grid" style="grid-template-columns: 1fr; max-width: 600px; margin: 0 auto;">
+                <div class="contact-form animate-on-scroll" style="box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-radius: 1rem; padding: 3rem;">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <h2 style="font-size: 2rem; color: var(--primary-color);">Sign Up</h2>
+                    </div>
+                    
+                    <form id="registerForm" action="index.html">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                        </div>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.9rem; cursor: pointer;">
+                                <input type="checkbox" style="width: auto; margin-top: 0.2rem;" required> 
+                                <span style="line-height: 1.4;">I agree to the <a href="#" style="color: var(--secondary-color);">Terms of Service</a> and <a href="#" style="color: var(--secondary-color);">Privacy Policy</a>.</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%; border-radius: 0.5rem; justify-content: center;">
+                            Create Account
+                        </button>
+                        
+                        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem;">
+                            <p style="color: #64748b;">Already have an account? <a href="login.html" style="color: var(--secondary-color); font-weight: bold; text-decoration: none;">Log in here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 EDUMAX. All rights reserved. Software by ITE A CLASS GROUP 4</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

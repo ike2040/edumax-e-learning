@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUMAX - Online Learning Platform</title>
+    <meta name="description"
+        content="EDUMAX - Transform your future with our expert-led online courses. Learn coding, marketing, design, and more.">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; color: white;">
+                <div
+                    style="background-color: var(--secondary-color); width: 40px; height: 40px; transform: skew(-15deg); display: flex; align-items: center; justify-content: center;">
+                    <i class="fas fa-book-open" style="color: #1a2238; transform: skew(15deg);"></i>
+                </div>
+                <div style="display: flex; flex-direction: column; line-height: 1;">
+                    <span style="color: #fff; font-weight: 800; font-size: 1.4rem; letter-spacing: 1px;">EDUMAX</span>
+                    <span style="color: #ccc; font-size: 0.7rem; font-weight: 400; text-transform: none;">Education Of
+                        Best</span>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">HOME</a></li>
+                <li><a href="courses.html">COURSES</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="login.html" style="color: var(--secondary-color); font-weight: bold;"><i
+                            class="fas fa-user-circle" style="margin-right: 5px;"></i>LOGIN</a></li>
+            </ul>
+
+            <button class="mobile-menu-btn" style="color: white;">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 style="font-family: Georgia, 'Times New Roman', Times, serif; margin-bottom: 0;">
+                    <span
+                        style="display: block; color: white; font-weight: bolder; font-size: 4.5rem; line-height: 1.1;">Welcome</span>
+                    <span
+                        style="display: block; color: white; font-weight: bolder; font-size: 4.5rem; line-height: 1.1;">To</span>
+                    <span
+                        style="display: block; color: var(--secondary-color); font-weight: bolder; font-size: 4.5rem; line-height: 1.1;">Our
+                        University</span>
+                </h1>
+                <div class="hero-subtitles"
+                    style="font-family: 'Brush Script MT', 'Dancing Script', cursive; font-size: 2.2rem; color: white; margin-top: 1.5rem; margin-bottom: 2.5rem; line-height: 1.3;">
+                    <p style="margin-bottom: 0;">We belive nothing is more important than education.</p>
+                    <p>The best learning institution</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="courses.html" class="btn btn-secondary"
+                        style="font-weight: bold; padding: 1rem 2.5rem; border-radius: 0; font-size: 0.9rem; letter-spacing: 1px;">
+                        LEARN MORE
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Why Choose EDUMAX?</h2>
+                <p>Discover the benefits of learning with our platform and start your journey to success today.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of real-world experience in their fields.</p>
+                </div>
+
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Lifetime Access</h3>
+                    <p>Get unlimited access to your courses. Learn at your own pace, anytime, anywhere.</p>
+                </div>
+
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Recognized Certificates</h3>
+                    <p>Earn certificates upon completion to showcase your skills to employers.</p>
+                </div>
+
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Join a community of learners and get support from peers and instructors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Courses Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2
+                    style="font-family: Georgia, 'Times New Roman', Times, serif; font-size: 3rem; color: var(--primary-color);">
+                    Popular <span style="color: var(--secondary-color);">Courses</span></h2>
+                <p>Explore our most popular courses and start learning today.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images/course-web-tech.png" alt="Web App Development">
+                        <span class="course-badge">Bestseller</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Development</div>
+                        <h3>Web App Development</h3>
+                        <p>Master modern web technologies to build scalable and interactive web applications.</p>
+                        <a href="course-details.html"
+                            style="display: block; margin-bottom: 1rem; color: var(--secondary-color); font-weight: bold; text-decoration: none; border: 1px solid var(--secondary-color); text-align: center; padding: 0.5rem; border-radius: 4px; transition: 0.3s background;"
+                            onmouseover="this.style.background='var(--secondary-color)'; this.style.color='white'"
+                            onmouseout="this.style.background='transparent'; this.style.color='var(--secondary-color)'">View
+                            Course Details</a>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(4.9)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images/course-ui-ux.png" alt="UI/UX Design">
+                        <span class="course-badge">New</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Design</div>
+                        <h3>UI/UX DESIGN</h3>
+                        <p>Learn to create stunning user interfaces and seamless user experiences for digital products.
+                        </p>
+                        <a href="course-details.html"
+                            style="display: block; margin-bottom: 1rem; color: var(--secondary-color); font-weight: bold; text-decoration: none; border: 1px solid var(--secondary-color); text-align: center; padding: 0.5rem; border-radius: 4px; transition: 0.3s background;"
+                            onmouseover="this.style.background='var(--secondary-color)'; this.style.color='white'"
+                            onmouseout="this.style.background='transparent'; this.style.color='var(--secondary-color)'">View
+                            Course Details</a>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(4.7)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images/course-math-it.png" alt="Mathematics in IT">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Technology</div>
+                        <h3>Mathematics in IT</h3>
+                        <p>Essential mathematical concepts for computer science and information technology.</p>
+                        <a href="course-details.html"
+                            style="display: block; margin-bottom: 1rem; color: var(--secondary-color); font-weight: bold; text-decoration: none; border: 1px solid var(--secondary-color); text-align: center; padding: 0.5rem; border-radius: 4px; transition: 0.3s background;"
+                            onmouseover="this.style.background='var(--secondary-color)'; this.style.color='white'"
+                            onmouseout="this.style.background='transparent'; this.style.color='var(--secondary-color)'">View
+                            Course Details</a>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(4.8)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images/course-graphic-design.png" alt="Graphic Design">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Design</div>
+                        <h3>GRAPHIC DESIGN</h3>
+                        <p>Master visual communication through branding, typography, and professional design layouts.
+                        </p>
+                        <a href="course-details.html"
+                            style="display: block; margin-bottom: 1rem; color: var(--secondary-color); font-weight: bold; text-decoration: none; border: 1px solid var(--secondary-color); text-align: center; padding: 0.5rem; border-radius: 4px; transition: 0.3s background;"
+                            onmouseover="this.style.background='var(--secondary-color)'; this.style.color='white'"
+                            onmouseout="this.style.background='transparent'; this.style.color='var(--secondary-color)'">View
+                            Course Details</a>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(4.9)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-btn animate-on-scroll">
+                <a href="courses.html" class="btn btn-primary btn-large">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>What Our Students Say</h2>
+                <p>Join thousands of satisfied learners who have transformed their careers.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-content">"EDUMAX completely changed my career path. The web development
+                        bootcamp gave me all the skills I needed to land my dream job as a frontend developer."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                        <div>
+                            <h4>Rebecca Kudabakim</h4>
+                            <p>Frontend Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-content">"The instructors are amazing and the course content is top-notch. I
+                        loved the flexibility of learning at my own pace while working full-time."</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>Data Analyst</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card animate-on-scroll">
+                    <p class="testimonial-content">"Best investment I've made in my education. The digital marketing
+                        course helped me grow my business by 300% in just 6 months!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rodriguez">
+                        <div>
+                            <h4>Emily Rodriguez</h4>
+                            <p>Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="animate-on-scroll">Ready to Start Learning?</h2>
+            <p class="animate-on-scroll">Join over 50,000 students already learning on EDUMAX. Get unlimited access to
+                all courses by registering.</p>
+            <a href="courses.html" class="btn btn-secondary btn-large animate-on-scroll">
+                <i class="fas fa-rocket"></i>
+                Get Started Today
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 style="display: flex; align-items: center; gap: 10px;">
+                        <div
+                            style="background-color: var(--secondary-color); width: 30px; height: 30px; transform: skew(-15deg); display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-book-open"
+                                style="color: #1a2238; transform: skew(15deg); font-size: 1rem;"></i>
+                        </div>
+                        <div style="display: flex; flex-direction: column; line-height: 1;">
+                            <span
+                                style="color: #fff; font-weight: 800; font-size: 1.2rem; letter-spacing: 1px;">EDUMAX</span>
+                            <span
+                                style="color: #ccc; font-size: 0.6rem; font-weight: 400; text-transform: none;">Education
+                                Of Best</span>
+                        </div>
+                    </h3>
+                    <p>Empowering learners worldwide with quality education and practical skills for the modern world.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="feedback.html">User Feedback</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Popular Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Web App Development</a></li>
+                        <li><a href="courses.html">UI/UX DESIGN</a></li>
+                        <li><a href="courses.html">MATHEMATICS IN IT</a></li>
+                        <li><a href="courses.html">GRAPHIC DESIGN</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Subscribe to Newsletter</h4>
+                    <p>Get the latest updates on new courses and promotions.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 EDUMAX. All rights reserved. Software by ITE A CLASS GROUP 4</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
